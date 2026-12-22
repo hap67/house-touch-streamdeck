@@ -1,6 +1,6 @@
 import AppKit
 import Network
-import IndigoHomeCore
+import HomeCore
 
 /// Gets the connection to Indigo back quickly: at once when the Mac wakes or the network returns, without waiting out an
 /// old pause. The store's own growing pauses apply otherwise.

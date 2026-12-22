@@ -16,7 +16,7 @@ House Touch is not made by, or affiliated with, Perceptive Automation (the maker
 
 1. Download the **.streamDeckPlugin** file from the latest release on this repository's Releases page.
 2. Double-click it, and confirm in the Stream Deck app. The file is signed and notarized by Apple.
-3. Drag **Indigo Control** (under House Touch) onto a key. Type the **Address** of the Indigo Mac (for example `indigo-mac.local` or `192.168.1.20`) and the **API key**, and click **Connect**.
+3. Drag **House Control** (under House Touch) onto a key. Type the **Address** of the Indigo Mac (for example `indigo-mac.local` or `192.168.1.20`) and the **API key**, and click **Connect**.
 4. The same panel then shows that key's settings: choose a Device, an Action Group or a Variable.
 
 The connection is asked for once. Every key and dial after that shows only its own settings. If macOS asks whether Stream Deck may find devices on the local network, choose Allow.
@@ -56,7 +56,7 @@ scripts/build-stream-deck.sh
 
 It makes `build/Stream Deck/House Touch.streamDeckPlugin`, for the Mac that built it, and a folder `To Sign`. A copy for other Macs has to be signed with a Developer ID certificate and notarized: run `./sign-stream-deck.sh` in `To Sign` on a Mac with that certificate (`--help` lists its options).
 
-Tests: `swift test` in `StreamDeck`, and in `Packages/IndigoHomeCore` for the shared code. The plugin is built on `IndigoHomeCore`, the shared code of the House Touch apps, which is why it is here too. There is no third-party code. Comments in the code sometimes name design notes (`Docs/…`, `BACKLOG.md`) of the main House Touch project, which aren't published here.
+Tests: `swift test` in `StreamDeck`, and in `Packages/HomeCore` for the shared code. The plugin is built on `HomeCore`, the shared code of the House Touch apps, which is why it is here too. There is no third-party code. Comments in the code sometimes name design notes (`Docs/…`, `BACKLOG.md`) of the main House Touch project, which aren't published here.
 
 ## License
 

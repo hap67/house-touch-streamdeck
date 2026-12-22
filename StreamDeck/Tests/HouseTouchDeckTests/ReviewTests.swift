@@ -1,5 +1,5 @@
 import XCTest
-@testable import IndigoHomeCore
+@testable import HomeCore
 @testable import HouseTouchDeck
 
 /// Faults a review of the first version found, and checks nothing had covered.

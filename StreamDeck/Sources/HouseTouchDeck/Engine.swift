@@ -1,5 +1,5 @@
 import Foundation
-import IndigoHomeCore
+import HomeCore
 
 /// The plugin: takes what the Stream Deck app says, keeps every key on every deck up to date, and sends presses to Indigo.
 @MainActor

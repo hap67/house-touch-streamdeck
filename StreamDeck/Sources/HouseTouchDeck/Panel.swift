@@ -1,5 +1,5 @@
 import Foundation
-import IndigoHomeCore
+import HomeCore
 
 /// What the settings panel shows: the connection in plain words, and the lists a key chooses from.
 @MainActor

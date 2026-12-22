@@ -6,10 +6,10 @@ import PackageDescription
 let package = Package(
     name: "HouseTouchStreamDeck",
     platforms: [.macOS("26.0")],
-    dependencies: [.package(path: "../Packages/IndigoHomeCore")],
+    dependencies: [.package(path: "../Packages/HomeCore")],
     targets: [
         // Everything that decides or draws something.
-        .target(name: "HouseTouchDeck", dependencies: [.product(name: "IndigoHomeCore", package: "IndigoHomeCore")]),
+        .target(name: "HouseTouchDeck", dependencies: [.product(name: "HomeCore", package: "HomeCore")]),
         .executableTarget(name: "HouseTouchStreamDeck", dependencies: ["HouseTouchDeck"]),
         // Draws the plugin's own icons while the plugin is packed.
         .executableTarget(name: "MakeIcons", dependencies: ["HouseTouchDeck"]),

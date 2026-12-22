@@ -1,6 +1,6 @@
 import AppKit
 import HouseTouchDeck
-import IndigoHomeCore
+import HomeCore
 
 // Started by the Stream Deck app, which says where to connect. No window, no Dock icon, no questions on screen.
 guard let arguments = LaunchArguments(CommandLine.arguments) else {

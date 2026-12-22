@@ -1,5 +1,5 @@
 import XCTest
-@testable import IndigoHomeCore
+@testable import HomeCore
 @testable import HouseTouchDeck
 
 /// What each press sends, and what each key says it will do.

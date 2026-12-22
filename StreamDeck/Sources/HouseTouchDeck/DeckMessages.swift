@@ -1,5 +1,5 @@
 import Foundation
-import IndigoHomeCore
+import HomeCore
 
 /// How the Stream Deck app starts the plugin: `-port 28196 -pluginUUID … -registerEvent registerPlugin -info {…}`.
 public struct LaunchArguments: Equatable {

@@ -1,6 +1,6 @@
 import AppKit
 import XCTest
-@testable import IndigoHomeCore
+@testable import HomeCore
 @testable import HouseTouchDeck
 
 /// The icon a person chose for a key, and the pictures of variables.

@@ -1,6 +1,6 @@
 import XCTest
 import CryptoKit
-@testable import IndigoHomeCore
+@testable import HomeCore
 @testable import HouseTouchDeck
 
 /// Presses around a lost connection, keys on several decks, the settings panel, and what Stream Deck says.

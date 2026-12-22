@@ -1,6 +1,6 @@
 import XCTest
 import DeckRunApart
-@testable import IndigoHomeCore
+@testable import HomeCore
 @testable import HouseTouchDeck
 
 /// Stands in for the Stream Deck app: keeps what it is told.

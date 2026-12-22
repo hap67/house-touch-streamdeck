@@ -1,6 +1,6 @@
 import WebKit
 import XCTest
-@testable import IndigoHomeCore
+@testable import HomeCore
 @testable import HouseTouchDeck
 
 /// Choosing in the panel: lists that fill it, by folder, the larger window, and the icons.

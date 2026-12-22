@@ -1,6 +1,6 @@
 import WebKit
 import XCTest
-@testable import IndigoHomeCore
+@testable import HomeCore
 @testable import HouseTouchDeck
 
 /// The real panel page in a web view that is never shown, talking to the real engine.
@@ -420,7 +420,7 @@ final class PanelPageTests: XCTestCase {
         XCTAssertEqual(manifest["UUID"] as? String, DeckAction.pluginUUID)
         let actions = try XCTUnwrap(manifest["Actions"] as? [[String: Any]])
         XCTAssertEqual(actions.compactMap { $0["UUID"] as? String }, [DeckAction.uuid])
-        XCTAssertEqual(actions.first?["Name"] as? String, "Indigo Control")
+        XCTAssertEqual(actions.first?["Name"] as? String, "House Control")
         XCTAssertEqual(manifest["Name"] as? String, "House Touch")
 
         let images = FileManager.default.temporaryDirectory.appending(path: UUID().uuidString)

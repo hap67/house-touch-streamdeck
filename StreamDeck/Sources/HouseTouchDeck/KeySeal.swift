@@ -1,6 +1,6 @@
 import CryptoKit
 import Foundation
-import IndigoHomeCore
+import HomeCore
 
 /// The panel hands the API key over through the Stream Deck app. It is sealed for this run of the plugin first, so the
 /// key itself is never in the Stream Deck app's messages.

@@ -1,5 +1,5 @@
 import Foundation
-import IndigoHomeCore
+import HomeCore
 
 public enum DeckAction {
     public static let pluginUUID = "com.5th-imperium.indigohome.streamdeck"

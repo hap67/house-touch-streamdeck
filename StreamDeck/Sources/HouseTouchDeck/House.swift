@@ -1,6 +1,6 @@
 import Foundation
 import Observation
-import IndigoHomeCore
+import HomeCore
 
 /// The house as the keys see it: Indigo's live lists, with the names, kinds, wall switches and icons the family set in
 /// House Touch. Reads only: nothing here is ever saved to the house.

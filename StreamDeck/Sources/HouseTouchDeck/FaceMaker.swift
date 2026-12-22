@@ -1,5 +1,5 @@
 import Foundation
-import IndigoHomeCore
+import HomeCore
 
 /// What each key says, from the house as it is.
 @MainActor

@@ -27,7 +27,7 @@
   "Actions": [
     {
       "UUID": "com.5th-imperium.indigohome.streamdeck.control",
-      "Name": "Indigo Control",
+      "Name": "House Control",
       "Tooltip": "A device, an action group or a variable: switch it, or see how it is.",
       "Icon": "images/control",
       "Controllers": [

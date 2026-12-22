@@ -1,6 +1,6 @@
 import Foundation
 import Security
-import IndigoHomeCore
+import HomeCore
 
 /// The API key in this Mac's login keychain, under the plugin's own name: never the House Touch app's item, which this
 /// neither reads nor changes. (The app's kind of keychain needs an app with a provisioning profile.) macOS lets only a

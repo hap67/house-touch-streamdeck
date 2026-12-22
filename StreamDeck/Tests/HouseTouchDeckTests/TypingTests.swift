@@ -1,6 +1,6 @@
 import WebKit
 import XCTest
-@testable import IndigoHomeCore
+@testable import HomeCore
 @testable import HouseTouchDeck
 
 /// Typing in the panel with real keys and clicks, in a window that is never shown: what is typed is saved, and the next

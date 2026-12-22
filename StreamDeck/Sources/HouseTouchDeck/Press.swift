@@ -1,5 +1,5 @@
 import Foundation
-import IndigoHomeCore
+import HomeCore
 
 /// One thing sent to Indigo.
 enum Order: Equatable {

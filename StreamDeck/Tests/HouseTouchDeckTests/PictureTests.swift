@@ -1,6 +1,6 @@
 import AppKit
 import XCTest
-@testable import IndigoHomeCore
+@testable import HomeCore
 @testable import HouseTouchDeck
 
 /// The key and strip pictures. With KEY_PICTURES set to a folder, they are written there too, to be looked at.

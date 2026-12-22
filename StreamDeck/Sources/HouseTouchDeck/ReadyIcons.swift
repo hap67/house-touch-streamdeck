@@ -1,4 +1,4 @@
-import IndigoHomeCore
+import HomeCore
 
 /// The short list behind "Icon" in the panel: a few pictures in plain words, to fit what the key is about. Each is an
 /// icon of the library and is stored like any other; "Automatic" comes before them and the whole library after.

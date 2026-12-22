@@ -1,5 +1,5 @@
 import AppKit
-import IndigoHomeCore
+import HomeCore
 
 /// The plugin's icons in the Stream Deck app, by the names in manifest.json.
 public enum PluginIcons {
