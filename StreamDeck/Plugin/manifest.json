@@ -1,0 +1,56 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "Name": "House Touch",
+  "UUID": "com.5th-imperium.indigohome.streamdeck",
+  "Version": "0.0.0.0",
+  "Author": "5th Imperium Software",
+  "Description": "Works the devices, action groups and variables of an Indigo home automation server.",
+  "Category": "House Touch",
+  "CategoryIcon": "images/category",
+  "Icon": "images/plugin",
+  "CodePath": "HouseTouch.app/Contents/MacOS/HouseTouchStreamDeck",
+  "PropertyInspectorPath": "panel/panel.html",
+  "DefaultWindowSize": [
+    560,
+    760
+  ],
+  "SDKVersion": 2,
+  "Software": {
+    "MinimumVersion": "7.1"
+  },
+  "OS": [
+    {
+      "Platform": "mac",
+      "MinimumVersion": "26"
+    }
+  ],
+  "Actions": [
+    {
+      "UUID": "com.5th-imperium.indigohome.streamdeck.control",
+      "Name": "Indigo Control",
+      "Tooltip": "A device, an action group or a variable: switch it, or see how it is.",
+      "Icon": "images/control",
+      "Controllers": [
+        "Keypad",
+        "Encoder"
+      ],
+      "DisableAutomaticStates": true,
+      "DisableCaching": true,
+      "States": [
+        {
+          "Image": "images/control-key",
+          "TitleAlignment": "bottom"
+        }
+      ],
+      "Encoder": {
+        "layout": "layouts/strip.json",
+        "Icon": "images/control-key",
+        "TriggerDescription": {
+          "Push": "Switch or run",
+          "Rotate": "Brightness or speed",
+          "Touch": "Switch or run"
+        }
+      }
+    }
+  ]
+}

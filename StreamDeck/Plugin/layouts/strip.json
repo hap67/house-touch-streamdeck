@@ -1,0 +1,7 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/layout.json",
+  "id": "house-touch-strip",
+  "items": [
+    { "key": "strip", "type": "pixmap", "rect": [0, 0, 200, 100] }
+  ]
+}
