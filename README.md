@@ -14,7 +14,7 @@ House Touch is not made by, or affiliated with, Perceptive Automation (the maker
 
 ## Installing
 
-1. Download **House Touch.streamDeckPlugin** from this repository's Releases page.
+1. Download the **.streamDeckPlugin** file from the latest release on this repository's Releases page.
 2. Double-click it, and confirm in the Stream Deck app. The file is signed and notarized by Apple.
 3. Drag **Indigo Control** (under House Touch) onto a key. Type the **Address** of the Indigo Mac (for example `indigo-mac.local` or `192.168.1.20`) and the **API key**, and click **Connect**.
 4. The same panel then shows that key's settings: choose a Device, an Action Group or a Variable.
